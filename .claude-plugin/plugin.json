@@ -1,0 +1,7 @@
+{
+  "name": "ai4se-sdd-harness",
+  "version": "1.0.0",
+  "description": "Spec-Driven Development (SDD) & Kroma-standard multi-agent harness with SWEBOK/LGPD compliance, zero-comment camelCase enforcement, and editorial-commerce UI craft",
+  "author": { "name": "Jolie Pavan" },
+  "keywords": ["sdd", "ai4se", "swebok", "lgpd", "multi-agent", "harness"]
+}

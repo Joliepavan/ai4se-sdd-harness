@@ -1,0 +1,12 @@
+{
+  "name": "ai4se-sdd-harness",
+  "description": "Spec-Driven Development harness for Claude Code",
+  "owner": { "name": "Jolie Pavan" },
+  "plugins": [
+    {
+      "name": "ai4se-sdd-harness",
+      "source": "./",
+      "description": "Spec-Driven Development (SDD) multi-agent harness with a human-approved QA gate"
+    }
+  ]
+}
